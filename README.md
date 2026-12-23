@@ -14,7 +14,7 @@
 Underground there is no GPS, and walls, rock and corridors reflect ordinary radio signals. **Ultra-wideband (UWB)** radio sends pulses about 2 ns long, so the
 direct signal can be told apart from its reflections and the distance measured to within centimetres.
 
-Four **anchors** stand on tripods around the work area. They measure the distances between each other and work out their own layout in one to two minutes.
+Four **anchors** or stationary points stand on tripods around the work area. They measure the distances between each other and work out their own layout in one to two minutes.
 The **rover** carries one ESP32-WROVER with a UWB radio. It measures its distance to all four anchors about 5.5 times a second, computes where it is, and
 drives to any point you click in a web page that **the rover serves itself** (`http://uwb-rover.local`). No PC, no server, no IP address.
 
